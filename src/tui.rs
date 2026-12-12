@@ -3378,7 +3378,7 @@ impl App {
                 if is_basic_terminal() {
                     RenderMode::Braille
                 } else {
-                    RenderMode::Kitty
+                    RenderMode::Auto
                 }
             });
         let (thumb_tx, thumb_rx) = mpsc::channel();
